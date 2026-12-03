@@ -30,6 +30,8 @@ dist-ssr
 !.env.example
 /.gemini/
 /supabase/
-supabase/
+supabase/migrations
+supabase/.temp
+
 
 
