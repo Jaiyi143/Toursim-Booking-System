@@ -28,7 +28,7 @@ export function SiteLayout() {
   return (
     <div className="flex min-h-dvh flex-col">
       <a href="#main" className="skip-link">Skip to content</a>
-      <header id="top" className="bg-ink text-white">
+      <header id="top" className="sticky top-0 z-30 border-b border-white/10 bg-ink/92 text-white backdrop-blur-md">
         <div className="page-width flex min-h-[74px] items-center justify-between gap-2 sm:gap-4">
           <Link className="flex min-h-11 items-center gap-2 rounded-sm sm:gap-2.5" to="/" aria-label="Nerea Travel Adventure home">
             <span className="block size-12 shrink-0 overflow-hidden rounded-full bg-ink sm:size-16">

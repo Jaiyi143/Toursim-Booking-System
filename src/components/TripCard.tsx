@@ -5,10 +5,10 @@ const actionClass = 'inline-flex min-h-11 cursor-pointer items-center gap-2 roun
 
 export function TripCard({ trip, onPreview }: { trip: Trip; onPreview?: (trip: Trip) => void }) {
   return (
-    <article className="flex flex-col overflow-hidden rounded-[1.25rem] border border-line bg-white shadow-[0_5px_18px_#15242d08]">
-      <div className="relative">
-        <img src={photos + trip.image} alt={trip.alt} loading="lazy" width={960} height={640} className="aspect-[16/10] w-full bg-mist object-cover" />
-        <p className="absolute top-4 left-4 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-ink">{trip.category}</p>
+    <article className="group flex flex-col overflow-hidden rounded-[1.25rem] border border-line bg-white shadow-[0_5px_18px_#15242d08] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_#0c4a6e18]">
+      <div className="relative overflow-hidden">
+        <img src={photos + trip.image} alt={trip.alt} loading="lazy" width={960} height={640} className="aspect-[16/10] w-full bg-mist object-cover transition-transform duration-500 group-hover:scale-105" />
+        <p className="absolute top-4 left-4 rounded-full border border-white/60 bg-white/90 px-3 py-1.5 text-xs font-bold text-ink backdrop-blur-sm">{trip.category}</p>
       </div>
       <div className="flex flex-1 flex-col p-5">
         <p className="text-xs font-extrabold tracking-[0.12em] text-deep-blue uppercase">{trip.destination}, {trip.province}</p>

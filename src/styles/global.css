@@ -1,14 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #1f2528;
-  --color-paper: #f7f8f5;
-  --color-mist: #eff4f7;
-  --color-line: #dce5e7;
-  --color-muted: #4d5c65;
-  --color-deep-blue: #2458a0;
-  --font-display: Georgia, "Times New Roman", serif;
-  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --color-ink: #15242d;
+  --color-paper: #f6f9fb;
+  --color-mist: #eaf2f7;
+  --color-line: #d4e3ec;
+  --color-muted: #475b67;
+  --color-deep-blue: #0e5a8a;
+  --color-ocean: #0ea5e9;
+  --color-coral: #ea580c;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
 }
 
 @layer base {
@@ -44,12 +46,13 @@
   }
 
   .primary-button {
-    @apply inline-flex cursor-pointer items-center justify-center rounded-xl px-6 font-extrabold text-ink;
-    background: linear-gradient(115deg, #b4cfff, #82abff);
+    @apply inline-flex cursor-pointer items-center justify-center rounded-xl px-6 font-extrabold text-white shadow-[0_6px_20px_#0e5a8a33] transition-all duration-200;
+    background: linear-gradient(120deg, #0ea5e9, #0e5a8a);
   }
 
   .primary-button:hover {
-    background: linear-gradient(115deg, #c2dbff, #9ebfff);
+    @apply -translate-y-0.5 shadow-[0_10px_26px_#0e5a8a47];
+    background: linear-gradient(120deg, #38bdf8, #0e6aa3);
   }
 
   .skip-link {
