@@ -30,6 +30,6 @@ dist-ssr
 !.env.example
 /.gemini/
 /supabase/
-
+supabase/
 
 
